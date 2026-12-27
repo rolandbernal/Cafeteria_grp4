@@ -62,8 +62,3 @@ database/collection browser.
 **Favorites Page**
 <img width="1917" height="1072" alt="image" src="https://github.com/user-attachments/assets/2a07ce2a-bfb9-41f8-83c8-202802d92600" />
 
-## YOLO Achievement Test
-
-Testing GitHub Pull Request workflow.
-
-Testing gett
